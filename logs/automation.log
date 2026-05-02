@@ -1,0 +1,66 @@
+2026-05-02 13:08:45 DEBUG TestNG - suiteXmlPath: "C:\Users\bala karthikeyan\eclipse-workspace\opencart-cucumber\testng.xml"
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 12 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-02 13:08:45 INFO  Utils - [TestNG] Running:
+  C:\Users\bala karthikeyan\eclipse-workspace\opencart-cucumber\testng.xml
+
+2026-05-02 13:08:45 INFO  Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+2026-05-02 13:10:43 INFO  ScenarioContext - === Scenario started: Successful account registration with random valid data ===
+2026-05-02 13:10:43 INFO  ScenarioContext - User is on the home page
+2026-05-02 13:11:04 INFO  ScenarioContext - Clicked on My Account
+2026-05-02 13:11:14 ERROR ScenarioContext - Scenario FAILED — screenshot attached: Successful account registration with random valid data
+2026-05-02 13:11:14 INFO  ScenarioContext - === Scenario finished: Successful account registration with random valid data | Status: FAILED ===
+2026-05-02 13:13:01 INFO  ScenarioContext - === Scenario started: Successful login with valid credentials from config ===
+2026-05-02 13:13:01 INFO  ScenarioContext - User is on the home page
+2026-05-02 13:13:22 INFO  ScenarioContext - Clicked My Account
+2026-05-02 13:13:42 ERROR ScenarioContext - Scenario FAILED — screenshot attached: Successful login with valid credentials from config
+2026-05-02 13:13:42 INFO  ScenarioContext - === Scenario finished: Successful login with valid credentials from config | Status: FAILED ===
+2026-05-02 13:15:29 INFO  ScenarioContext - === Scenario started: Login with azeez12333@gmail.com - expected Valid ===
+2026-05-02 13:15:29 INFO  ScenarioContext - User is on the home page
+2026-05-02 13:15:51 INFO  ScenarioContext - Clicked My Account
+2026-05-02 13:16:21 ERROR ScenarioContext - Scenario FAILED — screenshot attached: Login with azeez12333@gmail.com - expected Valid
+2026-05-02 13:16:21 INFO  ScenarioContext - === Scenario finished: Login with azeez12333@gmail.com - expected Valid | Status: FAILED ===
+2026-05-02 13:18:08 INFO  ScenarioContext - === Scenario started: Login with invalid@example.com - expected Invalid ===
+2026-05-02 13:18:08 INFO  ScenarioContext - User is on the home page
+2026-05-02 13:18:29 INFO  ScenarioContext - Clicked My Account
+2026-05-02 13:18:50 ERROR ScenarioContext - Scenario FAILED — screenshot attached: Login with invalid@example.com - expected Invalid
+2026-05-02 13:18:50 INFO  ScenarioContext - === Scenario finished: Login with invalid@example.com - expected Invalid | Status: FAILED ===
+2026-05-02 13:20:36 INFO  ScenarioContext - === Scenario started: Login with notregistered@test.com - expected Invalid ===
+2026-05-02 13:20:36 INFO  ScenarioContext - User is on the home page
+2026-05-02 13:20:58 INFO  ScenarioContext - Clicked My Account
+2026-05-02 13:21:18 ERROR ScenarioContext - Scenario FAILED — screenshot attached: Login with notregistered@test.com - expected Invalid
+2026-05-02 13:21:18 INFO  ScenarioContext - === Scenario finished: Login with notregistered@test.com - expected Invalid | Status: FAILED ===
+2026-05-02 13:21:19 INFO  Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@4c2c44e8: 60 ms
+2026-05-02 13:21:19 INFO  Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@36dafa24: 11 ms
+2026-05-02 13:21:19 INFO  Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@67b560fe: 14 ms
+2026-05-02 13:21:19 INFO  Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@25d911a: 12 ms
+2026-05-02 13:21:19 INFO  Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@62058742: 13 ms
+2026-05-02 13:21:19 INFO  Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@aca2fc3: 0 ms
